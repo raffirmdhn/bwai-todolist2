@@ -726,7 +726,7 @@ export default function Page() {
 
         {/* Dynamic usage tips centered below */}
         <p className="text-center text-[10px] text-[#B2B2AE] uppercase tracking-widest font-mono mt-8 leading-relaxed">
-          Double-click any active task to edit. Persistent Local Storage activated.
+          ELYAS GANTENG
         </p>
 
       </div>
